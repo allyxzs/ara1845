@@ -1,0 +1,34 @@
+{
+  "routes": [
+    {
+      "name": "Aurora 300",
+      "from": "Porto Alto",
+      "to": "Vale Claro",
+      "distanceKm": 620,
+      "minutes": 155,
+      "topSpeedKmh": 300,
+      "stops": 1,
+      "price": 79
+    },
+    {
+      "name": "Serra Sprinter",
+      "from": "Rio Novo",
+      "to": "Serra Azul",
+      "distanceKm": 340,
+      "minutes": 118,
+      "topSpeedKmh": 250,
+      "stops": 3,
+      "price": 46
+    },
+    {
+      "name": "Capital Bullet",
+      "from": "Vale Claro",
+      "to": "Capital",
+      "distanceKm": 505,
+      "minutes": 132,
+      "topSpeedKmh": 320,
+      "stops": 0,
+      "price": 119
+    }
+  ]
+}
